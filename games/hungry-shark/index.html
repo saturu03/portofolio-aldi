@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Hungry Shark - game Scratch 3.0 yang bisa dimainkan langsung di portfolio Aldi Wiranata." />
+  <title>Hungry Shark | Aldi Wiranata</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="game.css" />
+</head>
+
+<body>
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header class="header">
+    <a href="../../index.html" class="logo">Portfolio<span>.</span></a>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../about.html">About</a>
+      <a href="../../portfolio.html" class="active" aria-current="page">Portfolio</a>
+      <a href="../../service.html">Service</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="game-page">
+    <section class="section section--page" id="hungry-shark">
+      <!-- ========== JUDUL & DESKRIPSI (HungryShark.tsx padanan statis) ========== -->
+      <div class="game-intro">
+        <span class="section-label">Playable Project</span>
+        <h1>Hungry <span>Shark</span></h1>
+        <p>
+          Aksi bawah laut berbasis Scratch 3.0: kendalikan hiu, kejar ikan kecil untuk menambah skor, dan hindari
+          pemangsa agar nyawa tidak habis. Seluruh logika gameplay dibuat dengan blok Scratch asli, lalu dikemas
+          menjadi player HTML menggunakan TurboWarp Packager.
+        </p>
+        <div class="game-badges">
+          <span>SCRATCH 3.0</span>
+          <span>TURBOWARP PACKAGER</span>
+          <span>PYTHON ASSET GENERATOR</span>
+          <span>PLAYABLE IN BROWSER</span>
+        </div>
+      </div>
+
+      <!-- ========== AREA GAME (GamePlayer.tsx padanan statis) ========== -->
+      <div class="game-stage">
+        <div class="game-toolbar">
+          <div class="game-toolbar-title">
+            <i class="bx bx-game" aria-hidden="true"></i>
+            Hungry Shark Player
+          </div>
+          <div class="game-toolbar-actions">
+            <button type="button" class="game-btn-primary" id="btn-play">
+              <i class="bx bx-play" aria-hidden="true"></i> Mainkan / Restart
+            </button>
+            <button type="button" id="btn-fullscreen">
+              <i class="bx bx-fullscreen" aria-hidden="true"></i> Fullscreen
+            </button>
+          </div>
+        </div>
+
+        <div class="game-frame-wrap" id="game-frame-wrap">
+          <div class="game-overlay" id="game-loading" role="status" aria-live="polite">
+            <div class="game-spinner" aria-hidden="true"></div>
+            <p>Menyiapkan player Scratch...</p>
+          </div>
+
+          <div class="game-overlay" id="game-error" role="alert" hidden>
+            <i class="bx bx-error-circle" style="font-size:42px;color:var(--accent)"></i>
+            <p>Player gagal dimuat. Coba tombol <strong>Mainkan / Restart</strong> atau buka halaman ini lewat server lokal.</p>
+          </div>
+
+          <iframe id="game-frame" title="Hungry Shark Scratch game"
+            src="../../public/games/hungry-shark/player/index.html"
+            allow="fullscreen; autoplay" allowfullscreen loading="eager"></iframe>
+        </div>
+
+        <div class="game-status" id="game-status">
+          Klik bendera hijau di dalam player untuk memulai. Audio aktif setelah interaksi pertama (kebijakan autoplay browser).
+        </div>
+      </div>
+
+      <!-- ========== KONTROL & INFORMASI (GameControls + GameInformation) ========== -->
+      <div class="game-details">
+        <section class="game-panel" aria-labelledby="controls-title">
+          <h2 id="controls-title"><i class="bx bx-joystick" aria-hidden="true"></i> Kontrol Game</h2>
+          <ul>
+            <li><i class="bx bx-up-arrow-alt" aria-hidden="true"></i> <span>Tombol panah <strong>↑ ↓ ← →</strong> menggerakkan hiu.</span></li>
+            <li><i class="bx bx-mouse" aria-hidden="true"></i> <span>Klik <strong>bendera hijau</strong> di player untuk mulai.</span></li>
+            <li><i class="bx bx-plus" aria-hidden="true"></i> <span>Makan ikan kuning/oranye untuk menambah <strong>skor</strong>.</span></li>
+            <li><i class="bx bx-heart" aria-hidden="true"></i> <span>Hindari ikan predator merah: tabrakan mengurangi <strong>nyawa</strong>.</span></li>
+            <li><i class="bx bx-refresh" aria-hidden="true"></i> <span>Tekan <strong>Spasi</strong> atau tombol <strong>Mainkan / Restart</strong> untuk mengulang.</span></li>
+          </ul>
+        </section>
+
+        <section class="game-panel" aria-labelledby="info-title">
+          <h2 id="info-title"><i class="bx bx-info-circle" aria-hidden="true"></i> Informasi Proyek</h2>
+          <div class="game-info-list">
+            <div class="game-info-row"><span>Format sumber</span><strong>Scratch 3.0 (.sb3)</strong></div>
+            <div class="game-info-row"><span>Player web</span><strong>TurboWarp Packager (HTML)</strong></div>
+            <div class="game-info-row"><span>Ukuran panggung</span><strong>480 × 360 px</strong></div>
+            <div class="game-info-row"><span>Aset</span><strong>PNG + WAV (Python/Pillow)</strong></div>
+            <div class="game-info-row"><span>Logika gameplay</span><strong>100% blok Scratch</strong></div>
+            <div class="game-info-row"><span>File proyek</span><strong>Game_Final.sb3</strong></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="game-actions">
+        <a class="btn" href="../../public/games/hungry-shark/Game_Final.sb3" download="Game_Final.sb3">
+          Download Game (.SB3) <i class="bx bxs-download" aria-hidden="true"></i>
+        </a>
+        <a class="btn btn-outline" href="../../portfolio.html">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i> Kembali ke Portfolio
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <a href="../../index.html" class="logo">Portfolio<span>.</span></a>
+    <p>&copy; 2026 Aldi Wiranata. Semua hak dilindungi.</p>
+    <a href="#hungry-shark" class="back-to-top">Back to top <i class="bx bx-up-arrow-alt" aria-hidden="true"></i></a>
+  </footer>
+
+  <!-- UI helper untuk iframe (bukan logika gameplay; gameplay tetap di blok Scratch) -->
+  <script>
+    (function () {
+      var PLAYER_SRC = '../../public/games/hungry-shark/player/index.html';
+      var frame = document.getElementById('game-frame');
+      var loading = document.getElementById('game-loading');
+      var errorBox = document.getElementById('game-error');
+      var wrap = document.getElementById('game-frame-wrap');
+      var status = document.getElementById('game-status');
+      var loaded = false;
+
+      function showError(message) {
+        loading.hidden = true;
+        errorBox.hidden = false;
+        status.textContent = message;
+      }
+
+      frame.addEventListener('load', function () {
+        loaded = true;
+        loading.hidden = true;
+        errorBox.hidden = true;
+      });
+
+      frame.addEventListener('error', function () {
+        showError('Player tidak dapat dimuat. Jalankan lewat server lokal (python -m http.server).');
+      });
+
+      window.setTimeout(function () {
+        if (!loaded) {
+          showError('Player tidak merespons. Coba tombol Mainkan / Restart.');
+        }
+      }, 12000);
+
+      document.getElementById('btn-play').addEventListener('click', function () {
+        loaded = false;
+        loading.hidden = false;
+        errorBox.hidden = true;
+        frame.src = PLAYER_SRC + '?restart=' + Date.now();
+      });
+
+      document.getElementById('btn-fullscreen').addEventListener('click', function () {
+        var request = frame.requestFullscreen || frame.webkitRequestFullscreen;
+        if (request) {
+          request.call(frame).catch(function () {
+            status.textContent = 'Fullscreen diblokir browser. Gunakan tombol fullscreen di dalam player.';
+          });
+        } else {
+          status.textContent = 'Browser ini tidak mendukung fullscreen pada iframe.';
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>

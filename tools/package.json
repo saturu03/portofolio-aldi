@@ -1,0 +1,15 @@
+{
+  "name": "hungry-shark-web-player-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds the TurboWarp HTML player for the Hungry Shark Scratch game.",
+  "scripts": {
+    "build": "node package_sb3.js"
+  },
+  "dependencies": {
+    "@turbowarp/packager": "3.14.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

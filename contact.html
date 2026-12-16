@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Lucius Meshach for web design and frontend development projects." />
+  <title>Contact | Lucius Meshach</title>
+
+  <!-- Google Fonts: Poppins (400, 500, 600, 700) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header class="header">
+    <a href="index.html" class="logo">Portfolio<span>.</span></a>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ========== CONTACT ========== -->
+  <main>
+    <section class="section section--page alt" id="contact">
+      <div class="section-header">
+        <span class="section-label">Halo semua</span>
+        <h2>Get In <span>Touch</span></h2>
+        <p>Punya ide atau proyek? Mari kita diskusikan.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Have a project in mind?</h3>
+          <p>
+            Saya siap membantu membangun website atau antarmuka yang Anda butuhkan.
+            Kirim pesan dan saya akan membalas secepatnya.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <i class="bx bxs-envelope" aria-hidden="true"></i>
+              <div><span>Email</span><a href="mailto:waldi3298@gmail.com">waldi3298@gmail.com</a></div>
+            </li>
+            <li>
+              <i class="bx bxs-phone" aria-hidden="true"></i>
+              <div><span>Phone</span><span class="value">+62 882-9447-2606</span></div>
+            </li>
+            <li>
+              <i class="bx bxs-map" aria-hidden="true"></i>
+              <div><span>Location</span><span class="value">Jakarta, Indonesia</span></div>
+            </li>
+          </ul>
+
+          <div class="social-icons contact-social">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/kyrdxy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <!-- Form tanpa backend: action mailto membuka aplikasi email pengirim -->
+        <form class="contact-form" action="mailto:waldi3298@gmail.com" method="post" enctype="text/plain">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <input type="text" name="subject" placeholder="Subject" required />
+          <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+          <button class="btn" type="submit">
+            Send Message
+            <i class="bx bx-send" aria-hidden="true"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <a href="index.html" class="logo">Portfolio<span>.</span></a>
+    <p>&copy; 2025 Aldi Wiranata. Semua hak dilindungi.</p>
+    <a href="#" class="back-to-top">Back to top <i class="bx bx-up-arrow-alt" aria-hidden="true"></i></a>
+  </footer>
+</body>
+</html>
